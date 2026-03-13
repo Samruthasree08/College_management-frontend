@@ -1,0 +1,42 @@
+[
+{  "Id": 1,
+    "name": "Santhiya srinithi A B",
+    "course": "B.Tech[CSBS]",
+    "rollno": "24UGCBS00058",
+    "duration": "2024-2028",
+    "regno": "710724244054"
+},
+
+{
+    "Id": 2,
+    "name": "Samrutha sree R L",
+    "course": "B.Tech[CSBS]",
+    "rollno": "24UGCBS00017",
+    "duration": "2024-2028",
+    "regno": "710724244050"
+},
+{
+    "Id": 3,
+    "name": "Sanjana S",
+    "course": "B.Tech[CSBS]",
+    "rollno": "24UGCBS00048",
+    "duration": "2024-2028",
+    "regno": "710724244052"
+},
+{
+    "Id": 4,
+    "name": "Shivani S",
+    "course": "B.Tech[CSBS]",
+    "rollno": "24UGCBS00049",
+    "duration": "2024-2028",
+    "regno": "710724244053"
+},
+{
+    "Id": 5,
+    "name": "Harini S",
+    "course": "B.Tech[CSBS]",
+    "rollno": "24UGCBS00050",
+    "duration": "2024-2028",
+    "regno": "710724244051"
+}
+]

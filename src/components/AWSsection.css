@@ -1,0 +1,10 @@
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+.card:hover{
+    background-color: hsla(0, 0%, 88%, 0.797);
+    transform-box: content-box;
+
+}

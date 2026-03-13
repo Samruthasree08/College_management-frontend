@@ -1,0 +1,14 @@
+input{
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid #f55597;
+    border-radius: 4px; 
+}
+button{
+    padding: 10px 20px;
+    background-color: #f55597;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}     
